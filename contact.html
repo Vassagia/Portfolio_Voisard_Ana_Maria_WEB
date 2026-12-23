@@ -3,20 +3,21 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Contact — Portfolio Ana-Maria</title>
+    <title>Contact · Ana Maria Marmy (Voisard)</title>
+    <meta name="description" content="Me contacter pour un stage de diplôme dès mi-juin 2027.">
 
-    <link rel="stylesheet" href="src/assets/css/reset.css" />
-    <link rel="stylesheet" href="src/assets/css/variables.css" />
-    <link rel="stylesheet" href="src/assets/css/base.css" />
-    <link rel="stylesheet" href="src/assets/css/layout.css" />
-    <link rel="stylesheet" href="src/assets/css/pages.css" />
+    <link rel="stylesheet" href="src/assets/css/reset.css">
+    <link rel="stylesheet" href="src/assets/css/variables.css">
+    <link rel="stylesheet" href="src/assets/css/base.css">
+    <link rel="stylesheet" href="src/assets/css/layout.css">
+    <link rel="stylesheet" href="src/assets/css/pages.css">
 </head>
 
 <body>
 <a class="skip-link" href="#contenu">Aller au contenu</a>
 
 <header class="topbar">
-    <div class="brand">Ana-Maria Voisard</div>
+    <div class="brand">Ana Maria Marmy (Voisard)</div>
 
     <nav class="main-nav" aria-label="Navigation principale">
         <ul>
@@ -28,7 +29,7 @@
     </nav>
 
     <div class="actions">
-        <a class="icon" href="https://www.linkedin.com/in/anamaria-voisard/" aria-label="LinkedIn">
+        <a class="icon" href="https://www.linkedin.com/in/anamaria-marmy-voisard/" aria-label="LinkedIn">
             <img src="src/assets/icons/linkedin.svg" alt="" class="icon-img">
         </a>
 
@@ -40,54 +41,22 @@
 
 <main id="contenu" class="container section">
     <h1>Contact</h1>
-    <p class="subtitle">N’hésitez pas à me laisser un message via le formulaire ci-dessous :</p>
+    <p class="subtitle">Un stage à proposer, une question sur un projet ? Écrivez-moi sur LinkedIn.</p>
 
-    <form id="contact-form" action="#" method="post">
-        <div>
-            <label for="nom">Nom</label>
-            <input id="nom" name="nom" type="text" placeholder="Votre nom" required />
-        </div>
+    <p class="card__liens">
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/anamaria-marmy-voisard/">M’écrire sur LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/Vassagia">Voir mon GitHub</a>
+    </p>
 
-        <div>
-            <label for="email">E-mail</label>
-            <input
-                    id="email"
-                    name="email"
-                    type="email"
-                    placeholder="votrenom@exemple.com"
-                    required
-            />
-        </div>
-
-        <div>
-            <label for="message">Message</label>
-            <textarea
-                    id="message"
-                    name="message"
-                    rows="5"
-                    placeholder="Votre message..."
-                    required
-            ></textarea>
-        </div>
-
-        <button class="btn btn-primary" type="submit">Envoyer</button>
-
-        <p id="confirmation" aria-live="polite"></p>
-    </form>
+    <p>J’habite à Develier, dans le Jura. Je parle français, roumain et anglais (C1).</p>
 </main>
 
 <footer class="site-footer">
-    <p>&copy; <span id="annee"></span> Ana-Maria Voisard — Tous droits réservés</p>
+    <p>&copy; <span id="annee"></span> Ana Maria Marmy (Voisard). Tous droits réservés.</p>
 </footer>
 
 <script>
     document.getElementById('annee').textContent = new Date().getFullYear();
-
-    document.getElementById('contact-form').addEventListener('submit', function (e) {
-        e.preventDefault();
-        document.getElementById('confirmation').textContent =
-            "Merci pour votre message (simulation locale).";
-    });
 </script>
 </body>
 </html>

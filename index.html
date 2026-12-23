@@ -1,9 +1,10 @@
 <!doctype html>
 <html lang="fr">
 <head>
-    <meta charset="utf-8" >
-    <meta name="viewport" content="width=device-width, initial-scale=1" >
-    <title>Accueil — Portfolio Ana-Maria</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Accueil · Ana Maria Marmy (Voisard)</title>
+    <meta name="description" content="Informatique de gestion à l'ESIG, après plus de six ans en production électronique et qualité. Stage de diplôme dès mi-juin 2027.">
 
     <link rel="stylesheet" href="src/assets/css/reset.css">
     <link rel="stylesheet" href="src/assets/css/variables.css">
@@ -16,7 +17,7 @@
 <a class="skip-link" href="#contenu">Aller au contenu</a>
 
 <header class="topbar">
-    <div class="brand">Ana-Maria Voisard</div>
+    <div class="brand">Ana Maria Marmy (Voisard)</div>
 
     <nav class="main-nav" aria-label="Navigation principale">
         <ul>
@@ -28,49 +29,70 @@
     </nav>
 
     <div class="actions">
-        <a class="icon" href="https://www.linkedin.com/in/anamaria-voisard/" aria-label="LinkedIn">
+        <a class="icon" href="https://www.linkedin.com/in/anamaria-marmy-voisard/" aria-label="LinkedIn">
             <img src="src/assets/icons/linkedin.svg" alt="" class="icon-img">
         </a>
 
         <a class="icon" href="https://github.com/Vassagia" aria-label="GitHub">
             <img src="src/assets/icons/github.svg" alt="" class="icon-img icon-img--invert-dark">
         </a>
-
-
     </div>
 </header>
 
 <main id="contenu">
     <section class="hero" aria-labelledby="hero-title">
         <figure class="hero__image">
-            <img src="src/assets/img/landing.jpg" alt="Portrait d’Ana-Maria">
-            <figcaption class="sr-only">Image d’en-tête</figcaption>
+            <img src="src/assets/img/landing.jpg" alt="Portrait d’Ana Maria Marmy">
         </figure>
 
         <div class="hero__content">
-            <h1 id="hero-title">Je m’appelle Ana-Maria Voisard.</h1>
-            <p class="subtitle">Étudiante à l’ESIG (informatique de gestion).
-                Expérience en production, micro-électronique et management d’équipe.
+            <h1 id="hero-title">Je pars d’un besoin du terrain et j’en fais une solution numérique.</h1>
+            <p class="subtitle">Je m’appelle Ana Maria. J’ai travaillé plus de six ans en production
+                électronique, jusqu’au poste de responsable de secteur et référente qualité.
+                Je suis maintenant en deuxième année d’informatique de gestion à l’ESIG, à Delémont.
             </p>
             <p>
-                <a class="btn btn-primary" href="contact.html">Me contacter</a>
+                <a class="btn btn-primary" href="projets.html">Voir mes projets</a>
                 <a class="btn btn-ghost" href="cv.html">Voir mon CV</a>
-                <a class="btn btn-ghost" href="#apropos">À propos</a>
+                <a class="btn btn-ghost" href="contact.html">Me contacter</a>
             </p>
         </div>
     </section>
 
-    <section id="apropos" class="section container" aria-labelledby="titre-apropos">
-        <h2 id="titre-apropos">À propos</h2>
-        <p>J’aime créer des interfaces simples, propres et accessibles.
-            Ce site est mon terrain d’apprentissage HTML/CSS, versionné avec Git
-            et documenté dans <code>/docs</code>.
-        </p>
+    <section class="section container" aria-labelledby="titre-travail">
+        <h2 id="titre-travail">Ma façon de travailler</h2>
+        <p>Chaque besoin devient une tâche sur GitHub. Mes assistants IA écrivent une grande partie du code
+            en suivant mes règles écrites. Je relis, je teste et je décide.</p>
+        <p>Ce réflexe vient de la production : on contrôle avant de livrer.</p>
+    </section>
+
+    <section class="section container" aria-labelledby="titre-projet">
+        <h2 id="titre-projet">Un projet à regarder en premier</h2>
+        <article class="card card--une">
+            <img src="src/assets/img/scamshield.jpg" width="1200" height="750"
+                 alt="Page d’accueil de ScamShield : un numéro de téléphone signalé trois fois">
+            <div>
+                <h3>ScamShield</h3>
+                <p>Le prototype d’un service antifraude. On y vérifie un numéro, une adresse e-mail ou un site suspect.
+                    Une personne valide chaque signalement avant qu’il compte.</p>
+                <p>134 tests automatisés tournent à chaque pull request.</p>
+                <p class="card__liens">
+                    <a class="btn btn-ghost" href="https://github.com/Vassagia/scamshield">Voir le code</a>
+                    <a class="btn btn-ghost" href="projets.html">Tous mes projets</a>
+                </p>
+            </div>
+        </article>
+    </section>
+
+    <section class="section container" aria-labelledby="titre-stage">
+        <h2 id="titre-stage">Je cherche un stage de diplôme</h2>
+        <p>Il dure 16 semaines et commence à la mi-juin 2027. L’analyse des processus, la qualité
+            et l’automatisation avec l’IA m’intéressent, surtout dans l’industrie et les PME.</p>
     </section>
 </main>
 
 <footer class="site-footer">
-    <p>&copy; <span id="annee"></span> Ana-Maria Voisard — Tous droits réservés</p>
+    <p>&copy; <span id="annee"></span> Ana Maria Marmy (Voisard). Tous droits réservés.</p>
 </footer>
 
 <script>

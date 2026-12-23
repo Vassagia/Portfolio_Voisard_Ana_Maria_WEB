@@ -246,3 +246,57 @@ a.btn:focus-visible {
     }
 }
 
+
+/* ================================
+   PROJETS : grandes cartes et cartes sans image
+   ================================ */
+.section .cards { padding: 0; }
+
+.card { align-content: start; }
+
+.cards--une .card { grid-template-rows: auto auto 1fr auto; }
+
+.cards--une .card > img,
+.card--une > img {
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top;
+    padding: 0;
+}
+
+.card--texte { grid-template-rows: auto 1fr auto; }
+
+.card__texte { display: grid; gap: 8px; align-content: start; }
+
+.card .muted,
+.card .card__tech {
+    font-size: .85rem;
+    color: var(--subtitle);
+}
+
+.card__liens { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.card--une { grid-template-rows: auto; }
+
+.card--une > div { display: grid; gap: 10px; align-content: center; }
+
+@media (min-width: 720px) {
+    .cards--une { grid-template-columns: repeat(2, 1fr); }
+    .card--une { grid-template-columns: 1.1fr 1fr; gap: 24px; }
+}
+
+/* Air entre les paragraphes et les boutons */
+.section > p + p,
+.section > p.card__liens { margin-top: 12px; }
+
+.hero__content .btn { margin-bottom: 8px; }
+
+/* Orange foncé : texte blanc lisible (contraste AA) */
+.btn-primary,
+.hero__content .btn-primary { background: #c73600; }
+
+.btn-primary:hover,
+.hero__content .btn-primary:hover { background: #a82d00; }
+
+a.btn-primary:visited { color: #fff; }

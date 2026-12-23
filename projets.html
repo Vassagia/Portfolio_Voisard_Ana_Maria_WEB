@@ -3,20 +3,21 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Projets — Portfolio Ana-Maria</title>
+    <title>Projets · Ana Maria Marmy (Voisard)</title>
+    <meta name="description" content="ScamShield, Brain Attic, PokéCare et mes autres projets en informatique de gestion.">
 
-    <link rel="stylesheet" href="src/assets/css/reset.css" />
-    <link rel="stylesheet" href="src/assets/css/variables.css" />
-    <link rel="stylesheet" href="src/assets/css/base.css" />
-    <link rel="stylesheet" href="src/assets/css/layout.css" />
-    <link rel="stylesheet" href="src/assets/css/pages.css" />
+    <link rel="stylesheet" href="src/assets/css/reset.css">
+    <link rel="stylesheet" href="src/assets/css/variables.css">
+    <link rel="stylesheet" href="src/assets/css/base.css">
+    <link rel="stylesheet" href="src/assets/css/layout.css">
+    <link rel="stylesheet" href="src/assets/css/pages.css">
 </head>
 
 <body>
 <a class="skip-link" href="#contenu">Aller au contenu</a>
 
 <header class="topbar">
-    <div class="brand">Ana-Maria Voisard</div>
+    <div class="brand">Ana Maria Marmy (Voisard)</div>
 
     <nav class="main-nav" aria-label="Navigation principale">
         <ul>
@@ -28,7 +29,7 @@
     </nav>
 
     <div class="actions">
-        <a class="icon" href="https://www.linkedin.com/in/anamaria-voisard/" aria-label="LinkedIn">
+        <a class="icon" href="https://www.linkedin.com/in/anamaria-marmy-voisard/" aria-label="LinkedIn">
             <img src="src/assets/icons/linkedin.svg" alt="" class="icon-img">
         </a>
 
@@ -40,48 +41,100 @@
 
 <main id="contenu" class="container section">
     <h1>Projets</h1>
-    <p class="subtitle">Quelques exercices et mini-réalisations pendant ma formation.</p>
+    <p class="subtitle">Ce que j’ai réalisé pendant ma formation à l’ESIG, seule ou en équipe.</p>
 
+    <ul class="cards cards--une">
+        <li>
+            <article class="card">
+                <img src="src/assets/img/scamshield.jpg" width="1200" height="750" alt="ScamShield : un numéro de téléphone signalé trois fois">
+                <h3>ScamShield</h3>
+                <div class="card__texte">
+                    <p class="muted">Projet individuel, 2026</p>
+                    <p>Le prototype d’un service antifraude. On y cherche un numéro, une adresse e-mail ou un site suspect. Une personne valide chaque signalement avant qu’il compte. J’ai défini le besoin, les règles métier et les droits d’accès. Mes assistants IA ont écrit une grande partie du code. 134 tests automatisés tournent à chaque pull request.</p>
+                    <p class="card__tech">PHP, Laravel, MySQL, API REST, GitHub Actions</p>
+                </div>
+                <p class="card__liens">
+                    <a class="btn btn-ghost" href="https://github.com/Vassagia/scamshield">Voir le code</a>
+                </p>
+            </article>
+        </li>
+        <li>
+            <article class="card">
+                <img src="src/assets/img/brain-attic.jpg" width="1200" height="750" alt="Brain Attic : la recherche et la liste des livres">
+                <h3>Brain Attic</h3>
+                <div class="card__texte">
+                    <p class="muted">Projet individuel, 2026</p>
+                    <p>Une bibliothèque de livres de sciences. On peut chercher un livre, filtrer par domaine, trier, ajouter, modifier et supprimer.</p>
+                    <p class="card__tech">HTML, CSS, JavaScript</p>
+                </div>
+                <p class="card__liens">
+                    <a class="btn btn-ghost" href="https://vassagia.github.io/brain-attic/">Essayer en ligne</a>
+                    <a class="btn btn-ghost" href="https://github.com/Vassagia/brain-attic">Voir le code</a>
+                </p>
+            </article>
+        </li>
+    </ul>
+
+    <h2>Autres projets</h2>
     <ul class="cards">
         <li>
-            <article class="card">
-                <img src="src/assets/img/timehive.jpg" alt="Aperçu du projet TimeHive en C#" />
-                <h3>TimeHive (C#)</h3>
-                <p>Petit gestionnaire de tâches en console (priorités, échéances, export CSV).</p>
-
-                <a class="btn btn-ghost" href="https://github.com/Vassagia" target="_blank" rel="noopener">
-                    Voir le code
-                </a>
+            <article class="card card--texte">
+                <h3>PokéCare</h3>
+                <div class="card__texte">
+                    <p class="muted">Projet en binôme, 2026</p>
+                    <p>Un centre de soins fictif, avec comptes, rendez-vous et historique des soins. J’ai réalisé le site web et contribué à l’application de bureau et à ses rapports PDF. Développement assisté par IA. Le code est privé, démonstration sur demande.</p>
+                    <p class="card__tech">JavaScript, C#, WPF, PHP, MySQL</p>
+                </div>
             </article>
         </li>
-
         <li>
-            <article class="card">
-                <img src="src/assets/img/tricorder.jpg" alt="Aperçu du Mini-Tricorder, capteur portable" />
-                <h3>Mini-Tricorder</h3>
-                <p>Capteur portable (CO₂, PM2.5, UV) avec affichage et log.</p>
-
-                <!-- Mets ici le vrai lien quand tu auras une page dédiée -->
-                <a class="btn btn-ghost" href="https://github.com/Vassagia" target="_blank" rel="noopener">
-                    Détails
-                </a>
+            <article class="card card--texte">
+                <h3>Supports de cours adaptés avec l’IA</h3>
+                <div class="card__texte">
+                    <p class="muted">Projet personnel, 2026</p>
+                    <p>Un système qui transforme des supports de cours en manuels adaptés à ma façon d’apprendre, pour 13 cours. Mes assistants IA suivent mes règles. L’IA propose, je décide.</p>
+                    <p class="card__tech">Assistants IA</p>
+                </div>
             </article>
         </li>
-
         <li>
-            <article class="card">
-                <img src="src/assets/img/cover.jpg" alt="Aperçu du site portfolio web" />
-                <h3>Portfolio Web</h3>
-                <p>Ce site : HTML sémantique, variables CSS, responsive mobile-first.</p>
-
-                <a class="btn btn-ghost" href="index.html">Voir l’accueil</a>
+            <article class="card card--texte">
+                <h3>Formation anti-phishing</h3>
+                <div class="card__texte">
+                    <p class="muted">Projet à trois, 2026</p>
+                    <p>Une formation aux bons réflexes pour une entreprise fictive de 80 personnes : analyse des besoins, affiche, guide, évaluations avant et après.</p>
+                    <p class="card__tech">Power Automate</p>
+                </div>
+            </article>
+        </li>
+        <li>
+            <article class="card card--texte">
+                <h3>Atelier ERP</h3>
+                <div class="card__texte">
+                    <p class="muted">Décembre 2026</p>
+                    <p>Dans ProConcept, j’ai créé les articles, la nomenclature et la gamme d’un produit, puis suivi une commande client jusqu’à l’ordre de fabrication. Dans Odoo, j’ai travaillé sur les achats, les ventes et le stock.</p>
+                    <p class="card__tech">ProConcept, Odoo</p>
+                </div>
+            </article>
+        </li>
+        <li>
+            <article class="card card--texte">
+                <h3>Tamagotchi Lite</h3>
+                <div class="card__texte">
+                    <p class="muted">Projet en binôme, 2025</p>
+                    <p>Un petit jeu en console. On garde un animal virtuel en vie avec trois jauges : faim, énergie et bonheur.</p>
+                    <p class="card__tech">C#</p>
+                </div>
+                <p class="card__liens">
+                    <a class="btn btn-ghost" href="https://github.com/Vassagia/TamagotchiLite_AMM_SBO_ESIG1">Voir le code</a>
+                </p>
             </article>
         </li>
     </ul>
 </main>
 
 <footer class="site-footer">
-    <p>&copy; <span id="annee"></span> Ana-Maria Voisard — Tous droits réservés</p>
+    <p>&copy; <span id="annee"></span> Ana Maria Marmy (Voisard). Tous droits réservés.</p>
 </footer>
 
 <script>
